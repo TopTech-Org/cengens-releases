@@ -23,6 +23,8 @@
   .date,.size { color:var(--mute); font-size:13px }
   .btn { display:flex; align-items:center; justify-content:center; width:100%; margin:16px 0 6px; padding:15px; border-radius:14px; font-weight:700; font-size:17px; text-decoration:none; background:linear-gradient(90deg,#0050bf,#1a7ff0); color:#fff }
   .size { text-align:center }
+  .btn2 { display:flex; align-items:center; justify-content:center; width:100%; margin:16px 0 6px; padding:13px; border-radius:14px; font-weight:700; font-size:15px; text-decoration:none; background:#fff; color:var(--p); border:1.5px solid var(--p) }
+  .note { color:var(--mute); font-size:13px; line-height:1.6; text-align:center }
   .ios { background:#f4f1f6; border-radius:14px; padding:14px; margin-top:14px; font-size:14px; line-height:1.6 }
   h2 { font-size:16px; margin:24px 0 4px }
   ol { padding-left:20px; color:#51445a; font-size:14px; line-height:1.8; margin:8px 0 }
@@ -41,6 +43,9 @@
   <div class="meta"><span class="pill" id="ver">เวอร์ชันล่าสุด</span> <span class="date" id="date"></span></div>
   <a class="btn" href="https://github.com/TopTech-Org/cengens-releases/releases/latest/download/CenGens.apk">ดาวน์โหลดสำหรับ Android</a>
   <div class="size"><span id="size"></span>Android 7 ขึ้นไป (64-bit)</div>
+  <!-- ลิงก์ทดสอบภายในของ Play คงที่ · ได้รุ่นล่าสุดที่ publish.sh play อัปโหลดขึ้นแทร็ก internal -->
+  <a class="btn2" href="https://play.google.com/apps/internaltest/4701733312727688244">ทดสอบผ่าน Google Play (เฉพาะผู้ทดสอบ)</a>
+  <div class="note">ต้องใช้บัญชี Google ที่อยู่ในรายชื่อผู้ทดสอบ · สลับระหว่าง Play กับไฟล์ APK ต้องถอนแอปเดิมก่อน (อัปเดตทับกันไม่ได้)</div>
   <div class="ios" id="ios" hidden>เครื่องนี้เป็น iPhone หรือ iPad ตอนนี้แอปมีเฉพาะ Android</div>
 
   <div class="box qr" id="qr">เปิดหน้านี้จากคอม? สแกนด้วยมือถือ<br><img src="qr.svg" alt="QR ลิงก์หน้านี้"></div>
