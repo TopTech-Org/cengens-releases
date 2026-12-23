@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CenGens — ดาวน์โหลดแอป</title>
-<meta name="description" content="CenGens ช้อปสดผ่านไลฟ์ — ดาวน์โหลดแอปสำหรับ Android">
+<meta name="description" content="CenGens ช้อปสดผ่านไลฟ์ — ดาวน์โหลดแอปสำหรับ Android และ iPhone">
 <meta property="og:title" content="CenGens — ดาวน์โหลดแอป">
-<meta property="og:description" content="ช้อปสดผ่านไลฟ์ สำหรับ Android">
+<meta property="og:description" content="ช้อปสดผ่านไลฟ์ สำหรับ Android และ iPhone">
 <meta property="og:image" content="https://toptech-org.github.io/cengens-releases/icon.png">
 <link rel="icon" href="icon.png">
 <style>
@@ -43,27 +43,44 @@
   <div class="meta"><span class="pill" id="ver">เวอร์ชันล่าสุด</span> <span class="date" id="date"></span></div>
   <a class="btn" href="https://github.com/TopTech-Org/cengens-releases/releases/latest/download/CenGens.apk">ดาวน์โหลดสำหรับ Android</a>
   <div class="size"><span id="size"></span>Android 7 ขึ้นไป (64-bit)</div>
-  <!-- ลิงก์ทดสอบภายในของ Play คงที่ · ได้รุ่นล่าสุดที่ publish.sh play อัปโหลดขึ้นแทร็ก internal -->
-  <a class="btn2" href="https://play.google.com/apps/internaltest/4701733312727688244">ทดสอบผ่าน Google Play (เฉพาะผู้ทดสอบ)</a>
-  <div class="note">ต้องใช้บัญชี Google ที่อยู่ในรายชื่อผู้ทดสอบ · สลับระหว่าง Play กับไฟล์ APK ต้องถอนแอปเดิมก่อน (อัปเดตทับกันไม่ได้)</div>
-  <div class="ios" id="ios" hidden>เครื่องนี้เป็น iPhone หรือ iPad ตอนนี้แอปมีเฉพาะ Android</div>
+  <a class="btn2" href="https://play.google.com/store/apps/details?id=com.toptech.cengens&amp;pcampaignid=web_share">เปิด CenGens บน Google Play</a>
+  <div class="note">สลับระหว่าง Google Play กับไฟล์ APK ต้องถอนแอปเดิมก่อน (อัปเดตทับกันไม่ได้)</div>
+  <div id="iosBox" hidden>
+    <a class="btn2" id="iosBtn">ทดสอบบน iPhone (TestFlight)</a>
+    <div class="note">iOS 15 ขึ้นไป · ติดตั้งผ่านแอป TestFlight ของ Apple (ฟรี)</div>
+  </div>
+  <div class="ios" id="iosSoon" hidden>เครื่องนี้เป็น iPhone หรือ iPad · รุ่นทดสอบบน iOS กำลังเตรียมเปิด ตอนนี้ติดตั้งได้เฉพาะ Android</div>
 
-  <div class="box qr" id="qr">เปิดหน้านี้จากคอม? สแกนด้วยมือถือ<br><img src="qr.svg" alt="QR ลิงก์หน้านี้"></div>
+  <div class="box qr" id="qr">สแกนด้วยมือถือ Android เพื่อเปิด CenGens บน Google Play<br><img src="qr.svg?v=play" alt="QR Code สำหรับเปิด CenGens บน Google Play"></div>
 
-  <h2>วิธีติดตั้ง</h2>
+  <h2>วิธีติดตั้งบน Android</h2>
   <ol>
     <li>กดปุ่มดาวน์โหลด รอจนไฟล์ <b>CenGens.apk</b> โหลดเสร็จ</li>
     <li>แตะไฟล์ที่โหลดมา ถ้าเครื่องถาม ให้อนุญาต "ติดตั้งแอปที่ไม่รู้จัก"</li>
     <li>กด <b>ติดตั้ง</b> แล้วเปิดแอป</li>
   </ol>
+  <div id="iosHow" hidden>
+    <h2>วิธีติดตั้งบน iPhone</h2>
+    <ol>
+      <li>ติดตั้งแอป <b>TestFlight</b> จาก App Store</li>
+      <li>กลับมาหน้านี้ แล้วกด <b>ทดสอบบน iPhone</b></li>
+      <li>กด <b>ยอมรับ</b> แล้วกด <b>ติดตั้ง</b> ใน TestFlight</li>
+    </ol>
+  </div>
   <div class="box"><b>เคยใช้แอป Sawas D / CenGens ตัวเดิม?</b> เวอร์ชันนี้เป็นแอปใหม่ ติดตั้งแยกจากแอปเดิม (ไม่ทับกัน) · บัญชีและข้อมูลอยู่ที่เซิร์ฟเวอร์ เข้าสู่ระบบด้วยบัญชีเดิมได้เลย<br>
     ติดตั้งและเข้าสู่ระบบแอปใหม่เรียบร้อยแล้ว ถอนแอปเดิมออกได้</div>
 
   <div class="more"><a href="https://app-zapshop.toptech-inter.com/privacy.html">นโยบายความเป็นส่วนตัว</a> · <a href="https://app-zapshop.toptech-inter.com/terms.html">ข้อกำหนดการใช้งาน</a></div>
 </main>
 <script>
-  const ios = /iPhone|iPad/i.test(navigator.userAgent);
-  if (ios) document.getElementById('ios').hidden = false;
+  // ลิงก์สาธารณะของ TestFlight (https://testflight.apple.com/join/…) · ว่าง = ซ่อนปุ่ม iOS ไว้ก่อน
+  const TESTFLIGHT = '';
+  // iPadOS แจ้งตัวเองเป็น Mac จึงดูจอสัมผัสด้วย
+  const ios = /iPhone|iPad/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  if (TESTFLIGHT) {
+    document.getElementById('iosBtn').href = TESTFLIGHT;
+    document.getElementById('iosBox').hidden = document.getElementById('iosHow').hidden = false;
+  } else if (ios) document.getElementById('iosSoon').hidden = false;
   if (ios || /Android/i.test(navigator.userAgent)) document.getElementById('qr').hidden = true;
   // เลขเวอร์ชัน/วันที่/ขนาด จาก release ล่าสุด — ดึงไม่ได้ก็ยังกดดาวน์โหลดได้ตามปกติ
   fetch('https://api.github.com/repos/TopTech-Org/cengens-releases/releases/latest')
